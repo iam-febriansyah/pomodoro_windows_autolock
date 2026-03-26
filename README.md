@@ -1,3 +1,5 @@
+![Tray Windows](image.png)
+
 "# pomodoro_windows_autolock"
 
 How to run:
